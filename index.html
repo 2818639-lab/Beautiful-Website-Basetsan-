@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Beautiful Website</title>
+</head>
+<body>
+    <h1><i>WELCOME TO MY BEAUTIFUL WEBSITE</i></h1>
+    <p>Coming to Uninersity can feel lonely and overwhelming, especially when you are far from home, far from your everyday face and far from your friends. This platform gives you the chance to meet your Promaths family from centres outside your own, your distant family members. This is your family away from home, your home away from home. Here we will meet and greet students from centres across South Africa, and start building new memories together</p>
+    <img src="Screenshot 2025-12-09 143943.jpeg" width="300">
+    <img src="Screenshot 2025-12-09 144914.jpeg" width="300">
+    <img src="Screenshot 2025-12-09 144831.jpeg" width="300">
+
+<form action="/submit" method="POST">
+    <fieldset>
+        <legend><h2>Personal Information</h2></legend>
+
+        <label for="Fullname">Fullname:</label>
+        <input type="text" id="fullname" placeholder="Basetsana Makena"><br>
+
+        <lable for="Nickname">Nickname:</lable>
+        <input type="text" id="Nickname" placeholder="Basi"><br>
+
+        <lable for="Age">Age:</lable>
+        <input type="number" min="16" step="1" id="Age" placeholder="19"><br>
+
+        <lable for="Kutlwanong Centre">Kutlwanong Centre:</lable>
+        <input type="text" id="Kutlwanong Centre" placeholder="Mamelodi Centre"><br>
+
+        <lable for="Faculty">Faculty:</lable>
+        <select id="Faculty" name="Faculty" style="width:300px;">
+            <option value="Science">Science</option>
+            <option value="Humanities">Humanitiees</option>
+            <option value="Engineering and built environment">Engineering and Built Environment</option>
+            <option value="Commerce Law and Management">Commerce Law and Management</option>
+            <option value="Health Sciences">Health Sciences</option>
+        </select><br>
+
+        <lable for="profilepicture">Upload your picture with a bright smile</lable>
+        <input type="file" id="profilepicture" accept="image/*"><br>
+
+    </fieldset>
+    <button type="submit">Submit</button>
+</form>
+<!--Footer-->
+<p><i>Kancane Kancane Sizophumelela</i></p>
+
+</body>
+</html>
